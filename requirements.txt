@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+chromadb
+sentence-transformers
+ollama
+arxiv
+certifi
+google-genai
+docling
+langchain-text-splitters
+pypdf
