@@ -8,6 +8,7 @@ PaperPilot is a local-first research workflow tool that helps you:
 - Ask questions in a chat UI and receive source-grounded answers.
 
 The backend uses FastAPI, ChromaDB, and Ollama (Llama 3.2). The frontend is a React + Vite app.
+<img width="1908" height="977" alt="image" src="https://github.com/user-attachments/assets/5bd39e32-2c19-4ad4-97a0-dff8fe8324d6" />
 
 ## Features
 
